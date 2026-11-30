@@ -1,0 +1,37 @@
+{
+ "title": "Demo: courtyard apartment",
+ "splat": {
+  "url": "scene.sog",
+  "bytes": 21480603
+ },
+ "background": [
+  0.285,
+  0.224,
+  0.13
+ ],
+ "start": {
+  "position": [
+   0.43,
+   0.898
+  ],
+  "lookAt": [
+   -0.087,
+   1.3,
+   2.83
+  ]
+ },
+ "walk": {
+  "url": "walk.png",
+  "originX": -4.394665078401401,
+  "originZ": -5.527182416071421,
+  "cell": 0.05
+ },
+ "plan": {
+  "url": "plan.png",
+  "originX": -4.444665078401401,
+  "originZ": -5.5771824160714205,
+  "metresPerPixel": 0.011111111111111112
+ },
+ "eyeHeight": 1.6,
+ "credit": "Original scan “SA3D_R&D_XP47” by Stephane Agullo (sa3d.fr), CC BY 4.0. Rebuilt from a simulated phone video."
+}
